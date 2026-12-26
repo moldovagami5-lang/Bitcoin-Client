@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "bitcoin-client",
+  "version": "${version}",
+  "name": "Bitcoin Client",
+  "description": "A custom Minecraft client.",
+  "authors": ["Bitcoin Client"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bitcoinclient.client.BitcoinClientClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
